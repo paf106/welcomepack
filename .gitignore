@@ -1,0 +1,67 @@
+# =========================
+# Minecraft Forge / Mod Dev
+# =========================
+
+# Entorno de ejecución (Minecraft dev)
+run/
+logs/
+crash-reports/
+
+# Builds
+build/
+out/
+*.log
+
+# Gradle
+.gradle/
+**/.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# En general NO ignores gradle-wrapper.properties ni gradlew
+# (se deben subir al repo)
+# gradlew
+# gradlew.bat
+# gradle/wrapper/gradle-wrapper.properties
+
+# Dependencias cacheadas (si aparecen)
+caches/
+
+# =========================
+# IDEs
+# =========================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VSCode
+.vscode/
+
+# =========================
+# Java / OS
+# =========================
+
+# Compilados Java
+*.class
+
+# Mac / Windows
+.DS_Store
+Thumbs.db
+
+# =========================
+# Otros
+# =========================
+
+# Archivos temporales
+*.tmp
+*.swp
+*~
+
+# Secrets o configs locales (si los tienes)
+*.env
